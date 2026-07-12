@@ -1,6 +1,8 @@
 ## Tenzies
 Built an interactive dice game in React where the goal is to make all ten dice show the same value by holding selected dice between rolls.
 
+<img width="1251" height="882" alt="image" src="https://github.com/user-attachments/assets/f95dcfdc-2437-4696-a143-764d96d0b609" />
+
 ## Project Setup
 Set up the React project and installed **nanoid** for unique IDs and **react-confetti** for the winning animation.
 
